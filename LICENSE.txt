@@ -1,0 +1,11 @@
+AeroColor FPV Studio · Warunki korzystania z wersji Free
+
+Możesz korzystać z bezpłatnej wersji edytora, instalować ją na swoich urządzeniach, montować filmy i udostępniać wyniki. Możesz również przesłać innym link do oficjalnej strony. Ta zgoda nie obejmuje sprzedaży, ponownego publikowania programu ani oferowania go pod własną marką. Zachowaj oznaczenia autorstwa. Prawa do materiałów użytkownika pozostają przy ich właścicielach.
+
+Zasady te dotyczą własnych elementów AeroColor. Nie ograniczają uprawnień wynikających z obowiązujących przepisów, osobnych licencji ani warunków platformy. Biblioteki zewnętrzne zachowują własne licencje wymienione w NOTICE.txt.
+
+AeroColor FPV Studio · Free edition terms
+
+You may use the free editor, install it on your devices, edit footage and share the results. You may share the official website link. This permission does not include selling, republishing or rebranding the application. Retain attribution. Rights to user content remain with the respective owners.
+
+These terms cover original AeroColor components. They do not limit rights under applicable law, separate licences or platform terms. Third-party components retain the licences listed in NOTICE.txt.
