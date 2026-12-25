@@ -1,5 +1,28 @@
 # AeroColor Free · Version history / Historia wersji
 
+## 1.8.0
+
+**English**
+
+- All browser tools and MP4 exports are free for videos up to 30 minutes. No account, ad viewing or watermark.
+- Merge several clips, reorder and trim them, preview the sequence or export each clip separately.
+- Cut to music from a local file with a target length of 15, 30 or 60 seconds. Review the result and undo it if needed.
+- Split, duplicate and reverse clips, vary playback speed, match colors and save individual frames as PNG files. Restore a local draft by selecting the original videos again.
+- Select **Contact** on the home page to see and copy **aerocolorsupport@gmail.com**.
+
+**Polski**
+
+- Wszystkie narzędzia w przeglądarce i eksport MP4 są darmowe dla filmów do 30 minut. Bez konta, obowiązkowych reklam i znaku wodnego.
+- Połącz kilka klipów, ustaw ich kolejność, przytnij i obejrzyj całość albo wyeksportuj każde ujęcie osobno.
+- Dopasuj cięcia do muzyki z własnego pliku. Wybierz docelową długość 15, 30 lub 60 sekund, sprawdź wynik i w razie potrzeby cofnij montaż.
+- Dziel, duplikuj i odwracaj klipy, płynnie zmieniaj tempo, dopasowuj kolory i zapisuj klatki jako PNG. Aby przywrócić lokalny szkic, ponownie wybierz oryginalne nagrania.
+- Kliknij **Kontakt** na stronie głównej, żeby zobaczyć i skopiować adres **aerocolorsupport@gmail.com**.
+
+---
+
+Earlier entries describe limits and distribution at the time of each release.
+Poniższe wpisy opisują limity i sposób udostępniania wcześniejszych wersji.
+
 ## 1.4.0
 
 **English**
