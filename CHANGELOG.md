@@ -1,5 +1,21 @@
 # AeroColor Free · Version history / Historia wersji
 
+## 1.4.0
+
+**English**
+
+- Switch between Original, Split and Effect to check your edit. Auto Color makes fewer unnecessary changes and recommends looks based on the scene.
+- Fine-tune individual colors, adjust shadows, midtones and highlights with color wheels, or match a reference photo. Save these adjustments with your looks.
+- Stabilization starts off for new clips. Motion tracking better preserves deliberate pans and handles gaps when details disappear. Supported DJI O4 and Avata 2 clips can use gyroscope data.
+- Choose English, Polish, German or Spanish. Free exports up to 30 fps. In Auto mode, a 50 fps clip can export at 25 fps for even frame spacing.
+
+**Polski**
+
+- Porównuj klatki w widokach Oryginał, Podział i Efekt. Auto-Kolor ogranicza zbędne korekty i podpowiada style pasujące do sceny.
+- Edytuj pojedyncze kolory, korzystaj z kół barwnych do cieni, półtonów i świateł lub dopasuj obraz do zdjęcia. Zapisuj te ustawienia we własnych stylach.
+- Dla nowych filmów stabilizacja jest domyślnie wyłączona. Śledzenie obrazu lepiej zachowuje zamierzone panoramy i radzi sobie z chwilowym brakiem pomiarów. Zgodne nagrania z DJI O4 i Avaty 2 mogą korzystać z danych żyroskopu.
+- Do wyboru są polski, angielski, niemiecki i hiszpański. Free eksportuje do 30 kl./s. W trybie Auto film 50 kl./s może zostać zapisany w 25 kl./s dla zachowania równych odstępów między klatkami.
+
 ## 1.2.0
 
 Five new Cinema looks include Chrome 35 and Alpine Jade. For 9:16 reels, use Auto frame or **Pick subject** to follow a distinct feature. Pick it again if the subject disappears behind an obstacle. **My looks** lets you save, download and import `.aerolook` files with color settings, effects and any LUT. Lite preview reduces the rendering load for large clips while keeping the selected export resolution. Gyro stabilization has also been refined for DJI O4 footage with motion data.
