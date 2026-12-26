@@ -9,7 +9,7 @@
 
 All editing tools and MP4 exports are free, with a 30-minute limit. No account, payment, ad viewing or watermark. Your video and audio stay on your device.
 
-The public editor is on **1.8.5**.
+The public editor is on **1.8.5**. The new panel names below are coming in **1.8.6**.
 
 ## Make your first movie
 
@@ -33,7 +33,9 @@ Use audio you have permission to publish. For music from the [YouTube Studio Aud
 - Find the palette, color wheels and reference matching in **More tools → Advanced colors**. Hiding the controls keeps your edits active.
 - Starting with 1.8.5, each new clip starts on **Auto**. If you know your camera profile, set it in **More tools → Advanced colors → Recording profile**.
 - In the basic view, select **My looks → Save look** to reuse your grade. Download an **.aerolook** file to take it to another device.
-- **Audio** provides separate controls for noise, wind, voice clarity and leveling. Select **Report a bug** in the footer to prepare a message that you can send yourself.
+- Open **Audio** on a clip with sound. Expand the controls under **Original** (**Audio effects and details** in 1.8.6) to reduce noise and wind, improve voice clarity or balance the volume. These controls affect the original recording.
+- Use the image controls (**Image effects** in 1.8.6) to reduce image noise or adjust sharpness, grain, vignette and glow.
+- Select **Report a bug** in the footer to prepare a message you can review and send.
 - Use **Projects & looks** to save your edit or reuse a look. To restore a local draft, open the same browser on the same device, choose **Restore** and select the original videos again. Keep those files.
 - For best results, use an up-to-date Chrome or Edge browser. Available resolutions and frame rates depend on your device and browser. If a 10-bit HEVC clip won’t play, try converting a copy to an 8-bit H.264 MP4.
 

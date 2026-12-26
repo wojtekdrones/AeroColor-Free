@@ -1,5 +1,15 @@
 # AeroColor Free · Version history / Historia wersji
 
+## 1.8.6 · Upcoming / W przygotowaniu
+
+**English**
+
+- Open **Audio** on a clip with sound. **Audio effects and details** sits directly below the original volume slider. **Image effects** has a separate image noise reduction control.
+
+**Polski**
+
+- W filmie z dźwiękiem rozwiń **Dźwięk**. Tuż pod głośnością oryginału znajdziesz **Efekty i szczegóły dźwięku**. Redukcja szumu obrazu ma osobny suwak w **Efektach obrazu**.
+
 ## 1.8.5
 
 **English**

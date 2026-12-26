@@ -9,7 +9,7 @@
 
 Wszystkie narzędzia i eksport MP4 są darmowe. Limit długości filmu wynosi **30 minut**. Nie musisz zakładać konta ani oglądać reklam. Gotowy film nie ma znaku wodnego. Nagrania i muzyka pozostają na Twoim urządzeniu.
 
-Na stronie działa wersja **1.8.5**.
+Na stronie działa wersja **1.8.5**. Opisane poniżej nowe nazwy paneli pojawią się w wersji **1.8.6**.
 
 ## Zmontuj pierwszy film
 
@@ -33,7 +33,9 @@ Użyj muzyki, którą możesz opublikować. Jeśli wybierasz utwór z [Bibliotek
 - Paletę, koła barw i wzór znajdziesz w **Więcej narzędzi → Zaawansowane kolory**. Gdy ukryjesz narzędzia, korekcja pozostanie aktywna.
 - Od wersji 1.8.5 każdy nowy film zaczyna z ustawieniem **Auto**. Jeśli znasz profil z kamery, możesz go wybrać w **Więcej narzędzi → Zaawansowane kolory → Profil nagrania**.
 - W widoku podstawowym wybierz **Moje style → Zapisz styl**, żeby później zastosować te same kolory. Plik **.aerolook** pozwala przenieść styl na inne urządzenie.
-- W **Dźwięk** ustawisz osobno redukcję szumu, wiatru, wyrazistość mowy i wyrównanie głośności. W stopce kliknij **Zgłoś błąd**, aby przygotować wiadomość do samodzielnego wysłania.
+- W filmie z dźwiękiem rozwiń **Dźwięk**. Pod suwakiem **Oryginał** rozwiń ustawienia filtrów (od 1.8.6 **Efekty i szczegóły dźwięku**). Zmniejsz szum lub wiatr, popraw wyrazistość mowy i wyrównaj głośność. Filtry dotyczą oryginalnego nagrania.
+- W ustawieniach obrazu (od 1.8.6 **Efekty obrazu**) możesz zmniejszyć szum obrazu albo dodać ostrość, ziarno, winietę lub poświatę.
+- W stopce kliknij **Zgłoś błąd**, aby przygotować wiadomość do samodzielnego wysłania.
 - W sekcji **Projekty i presety** zapiszesz projekt lub własny styl. Aby wrócić do lokalnego szkicu, otwórz tę samą przeglądarkę na tym samym urządzeniu, kliknij **Przywróć** i ponownie wybierz oryginalne nagrania. Zachowaj te pliki.
 - Najlepiej użyć aktualnej wersji Chrome lub Edge. Dostępne rozdzielczości i liczba klatek na sekundę zależą od urządzenia i przeglądarki. Jeśli nagranie HEVC 10-bit się nie odtwarza, spróbuj przekonwertować jego kopię do MP4 z kodekiem H.264 8-bit.
 
