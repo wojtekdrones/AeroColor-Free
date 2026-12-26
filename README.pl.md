@@ -7,26 +7,29 @@
 
 [Strona główna](https://aerocolor-fpv.slopedhouse10.chatgpt.site/?home&lang=pl) · [Otwórz edytor](https://aerocolor-fpv.slopedhouse10.chatgpt.site/?edit&lang=pl) · [English](README.md) · [Historia wersji](CHANGELOG.md)
 
-W **wersji 1.8.0** wszystkie narzędzia i eksport MP4 są darmowe. Limit długości filmu wynosi **30 minut**. Nie musisz zakładać konta ani oglądać reklam. Gotowy film nie ma znaku wodnego. Nagrania i muzyka pozostają na Twoim urządzeniu.
+W **wersji 1.8.2** wszystkie narzędzia i eksport MP4 są darmowe. Limit długości filmu wynosi **30 minut**. Nie musisz zakładać konta ani oglądać reklam. Gotowy film nie ma znaku wodnego. Nagrania i muzyka pozostają na Twoim urządzeniu.
 
 ## Zmontuj pierwszy film
 
-1. Otwórz edytor i przeciągnij suwak porównania w nagraniu demo. Kliknij **Wgraj film** i wybierz jeden lub kilka plików MP4 lub MOV.
+1. Kliknij **Wgraj film → Wgraj kilka filmów** i zaznacz nagrania. Jeśli pracujesz nad jednym klipem, użyj **Wgraj jeden film**. Dostępne formaty to MP4, MOV, M4V, WebM i MKV, zależnie od kodeków w przeglądarce.
 2. Sprawdź efekt funkcji Auto-Kolor, wybierz styl i proporcje obrazu. Do pionowej rolki wypróbuj 9:16. W razie potrzeby włącz stabilizację.
-3. Przy kilku klipach wybierz **Połącz w jeden film** i ustaw kolejność ujęć. Możesz też wyeksportować każdy klip osobno.
-4. Kliknij **Odtwórz całość**, żeby sprawdzić montaż, a następnie **Eksportuj**, żeby zapisać MP4.
+3. Zmień kolejność ujęć. Aby usunąć środek, ustaw suwak na początku zbędnego fragmentu i kliknij **Wytnij fragment**. Przesuń suwak do końca tego fragmentu i wybierz **Wytnij**.
+4. Kliknij **Odtwórz całość**. Nad podglądem sprawdź parametry filmu i dźwięk. Wybierz **Eksportuj**, aby zapisać MP4.
 
 [![Porównaj oryginał i efekt na przykładowym ujęciu w górach](media/comparison.jpg)](https://aerocolor-fpv.slopedhouse10.chatgpt.site/?edit&lang=pl)
 
 ## Montaż do muzyki
 
-Kliknij **Montuj do muzyki** → **Wybierz muzykę** i otwórz plik MP3, M4A lub WAV. Wybierz docelową długość 15, 30 lub 60 sekund i kliknij **Ułóż film**. AeroColor dopasuje cięcia do rytmu. Jeśli rytm jest słabo słyszalny, rozłoży cięcia równomiernie. Możesz poprawić wynik lub cofnąć montaż.
+Kliknij **Montuj do muzyki** → **Wybierz muzykę** i otwórz plik MP3, M4A lub WAV. Domyślne ustawienie **Cały film** zachowuje wszystkie ujęcia. Krótszy utwór gra w pętli, którą możesz wyłączyć w sekcji **Dźwięk**. Aby zrobić krótszy montaż, wybierz długość 15, 30 lub 60 sekund i kliknij **Ułóż film**. AeroColor dopasuje cięcia do rytmu. Jeśli rytm jest słabo słyszalny, rozłoży cięcia równomiernie. Możesz poprawić wynik lub cofnąć montaż.
 
 Użyj muzyki, którą możesz opublikować. Jeśli wybierasz utwór z [Biblioteki audio YouTube Studio](https://www.youtube.com/audiolibrary), sprawdź jego licencję, pobierz plik i otwórz go w AeroColor. Podaj autora, jeśli wymaga tego licencja.
 
 ## Dalsza edycja
 
-- W sekcji **Więcej narzędzi** podzielisz lub zduplikujesz klip, odtworzysz go od tyłu, płynnie zmienisz tempo, dopasujesz kolory między ujęciami albo zapiszesz klatkę jako PNG.
+- Ustaw suwak i wybierz **Tytuł i podpis → Dodaj podpis tutaj**. Wpisz tekst i wybierz 1, 2, 3 albo 5 s.
+- W **Więcej narzędzi → Edycja klipu** podzielisz lub zduplikujesz ujęcie, zmienisz kierunek i tempo albo zapiszesz klatkę PNG. Osobne pliki przygotujesz przez **Wybierz filmy do osobnego eksportu**.
+- Aby dopasować bieżące ujęcie do innego, otwórz **Zaawansowane kolory → Wzór** i wybierz ujęcie wzorcowe. Siłę efektu ustaw suwakiem.
+- W **Dźwięk** ustawisz osobno redukcję szumu, wiatru, wyrazistość mowy i wyrównanie głośności. W stopce kliknij **Zgłoś błąd**, aby przygotować wiadomość do samodzielnego wysłania.
 - W sekcji **Projekty i presety** zapiszesz projekt lub własny styl. Aby wrócić do lokalnego szkicu, otwórz tę samą przeglądarkę na tym samym urządzeniu, kliknij **Przywróć** i ponownie wybierz oryginalne nagrania. Zachowaj te pliki.
 - Najlepiej użyć aktualnej wersji Chrome lub Edge. Dostępne rozdzielczości i liczba klatek na sekundę zależą od urządzenia i przeglądarki. Jeśli nagranie HEVC 10-bit się nie odtwarza, spróbuj przekonwertować jego kopię do MP4 z kodekiem H.264 8-bit.
 

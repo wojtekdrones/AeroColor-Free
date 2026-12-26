@@ -1,5 +1,24 @@
 # AeroColor Free · Version history / Historia wersji
 
+## 1.8.2
+
+**English**
+
+- Open **Import video → Import multiple videos** to start a movie or add clips. Cut out a section with two points on the time slider.
+- Add short captions at the playhead. Keep all your shots with **Full movie**, loop shorter music or make a 15, 30 or 60 second edit to the beat.
+- Check duration, frame size, frame rate and audio before exporting. Use **Report a bug** to prepare a message without attaching footage.
+
+**Polski**
+
+- Wybierz **Wgraj film → Wgraj kilka filmów**, aby rozpocząć montaż lub dodać ujęcia. Zaznacz dwa miejsca na pasku czasu, żeby wyciąć środek.
+- Dodaj podpisy na kilka sekund. Ustaw **Cały film**, żeby zachować długość ujęć, zapętl krótszą muzykę lub wybierz 15, 30 albo 60 s do montażu w rytm muzyki.
+- Przed eksportem sprawdź czas, rozmiar, liczbę klatek na sekundę i dźwięk. **Zgłoś błąd** przygotuje wiadomość bez dołączania filmu.
+
+## 1.8.1
+
+- Open MP4, MOV, M4V, WebM and MKV with browser-supported codecs. Control noise, wind, voice clarity and leveling independently. Touch controls and import recovery have been improved.
+- Otwieraj MP4, MOV, M4V, WebM i MKV z kodekami obsługiwanymi przez przeglądarkę. Ustaw osobno redukcję szumu i wiatru, wyrazistość mowy oraz wyrównanie głośności. Usprawniliśmy dotyk i wczytywanie plików.
+
 ## 1.8.0
 
 **English**

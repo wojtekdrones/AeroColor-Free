@@ -7,26 +7,29 @@
 
 [Home](https://aerocolor-fpv.slopedhouse10.chatgpt.site/?home&lang=en) · [Open editor](https://aerocolor-fpv.slopedhouse10.chatgpt.site/?edit&lang=en) · [Polski](README.pl.md) · [Version history](CHANGELOG.md)
 
-**Version 1.8.0** gives you all editing tools and MP4 exports for free, with a 30-minute limit. No account, payment, ad viewing or watermark. Your video and audio stay on your device.
+**Version 1.8.2** gives you all editing tools and MP4 exports for free, with a 30-minute limit. No account, payment, ad viewing or watermark. Your video and audio stay on your device.
 
 ## Make your first movie
 
-1. Open the editor and drag the comparison slider on the built-in demo. Select **Import video** to choose one or more MP4 or MOV files.
+1. Select **Import video → Import multiple videos** to start a movie, or choose **Import one video** for a single clip. MP4, MOV, M4V, WebM and MKV are supported when your browser can decode them.
 2. Check the Auto Color result, pick a look and choose a frame size. Try 9:16 for a vertical video. Turn on stabilization if needed.
-3. For several clips, select **Merge into one movie** and arrange them in order. You can also export each clip separately.
-4. Select **Play all** to review your sequence, then **Export** to save the MP4.
+3. Arrange the shots. To remove a section, position the playhead at the start of the unwanted part and select **Cut out a section**. Move to the end of that part and select **Cut out**.
+4. Select **Play all** to review your sequence. Check the duration, resolution, frame rate and audio above the preview, then select **Export** to save the MP4.
 
 [![Compare the original and the edited landscape in the demo](media/comparison.jpg)](https://aerocolor-fpv.slopedhouse10.chatgpt.site/?edit&lang=en)
 
 ## Cut to music
 
-Select **Cut to music** → **Choose music** and open an MP3, M4A or WAV file. Choose a target duration of 15, 30 or 60 seconds and select **Create movie**. AeroColor uses the beat to time the cuts. If the beat is unclear, it spaces the cuts evenly. You can adjust the result or undo the edit.
+Select **Cut to music** → **Choose music** and open an MP3, M4A or WAV file. **Full movie** keeps every shot. Shorter tracks repeat unless you turn off looping in **Audio**. For a shorter edit, choose a target duration of 15, 30 or 60 seconds and select **Create movie**. AeroColor uses the beat to time the cuts. If the beat is unclear, it spaces the cuts evenly. You can adjust the result or undo the edit.
 
 Use audio you have permission to publish. For music from the [YouTube Studio Audio Library](https://www.youtube.com/audiolibrary), check the track’s license, download the file, then open it in AeroColor. Include any required credit.
 
 ## Keep editing
 
-- Open **More tools** to split or duplicate a clip, reverse it, change speed over time, match colors across clips or save a frame as a PNG.
+- Position the playhead and choose **Title and caption → Add caption here**. Type your caption and choose 1, 2, 3 or 5 seconds.
+- Open **More tools → Clip tools** to split or duplicate a clip, reverse it, vary its speed or save a frame as a PNG. Choose **Select videos for separate exports** for a batch of individual files.
+- Under **Advanced colors → Reference**, select another shot to match the current clip to it. Adjust the strength with the slider.
+- **Audio** provides separate controls for noise, wind, voice clarity and leveling. Select **Report a bug** in the footer to prepare a message that you can send yourself.
 - Use **Projects & looks** to save your edit or reuse a look. To restore a local draft, open the same browser on the same device, choose **Restore** and select the original videos again. Keep those files.
 - For best results, use an up-to-date Chrome or Edge browser. Available resolutions and frame rates depend on your device and browser. If a 10-bit HEVC clip won’t play, try converting a copy to an 8-bit H.264 MP4.
 
