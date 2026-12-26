@@ -7,7 +7,9 @@
 
 [Strona główna](https://aerocolor-fpv.slopedhouse10.chatgpt.site/?home&lang=pl) · [Otwórz edytor](https://aerocolor-fpv.slopedhouse10.chatgpt.site/?edit&lang=pl) · [English](README.md) · [Historia wersji](CHANGELOG.md)
 
-W **wersji 1.8.4** wszystkie narzędzia i eksport MP4 są darmowe. Limit długości filmu wynosi **30 minut**. Nie musisz zakładać konta ani oglądać reklam. Gotowy film nie ma znaku wodnego. Nagrania i muzyka pozostają na Twoim urządzeniu.
+Wszystkie narzędzia i eksport MP4 są darmowe. Limit długości filmu wynosi **30 minut**. Nie musisz zakładać konta ani oglądać reklam. Gotowy film nie ma znaku wodnego. Nagrania i muzyka pozostają na Twoim urządzeniu.
+
+Na stronie działa wersja **1.8.3**. Zmiany 1.8.4 i 1.8.5 czekają na publikację.
 
 ## Zmontuj pierwszy film
 
@@ -26,9 +28,10 @@ Użyj muzyki, którą możesz opublikować. Jeśli wybierasz utwór z [Bibliotek
 
 ## Dalsza edycja
 
-- Ustaw suwak i wybierz **Tytuł i podpis → Dodaj podpis tutaj**. Wpisz tekst i czas w sekundach, np. 2,5. Zatwierdź Enterem lub kliknij poza polem. Pod strzałką możesz też wybrać 1, 2, 3 albo 5 s.
+- Ustaw suwak i wybierz **Tytuł i podpis → Dodaj podpis tutaj**. Wpisz tekst i wybierz czas wyświetlania. Od wersji 1.8.4 możesz też wpisać własny czas, np. 2,5 s.
 - W **Więcej narzędzi → Edycja klipu** podzielisz lub zduplikujesz ujęcie, zmienisz kierunek i tempo albo zapiszesz klatkę PNG. Osobne pliki przygotujesz przez **Wgraj film → Eksportuj każdy film osobno**.
 - Paletę, koła barw i wzór znajdziesz w **Więcej narzędzi → Zaawansowane kolory**. Gdy ukryjesz narzędzia, korekcja pozostanie aktywna.
+- Od wersji 1.8.5 każdy nowy film zaczyna z ustawieniem **Auto**. Jeśli znasz profil z kamery, możesz go wybrać w **Więcej narzędzi → Zaawansowane kolory → Profil nagrania**.
 - W widoku podstawowym wybierz **Moje style → Zapisz styl**, żeby później zastosować te same kolory. Plik **.aerolook** pozwala przenieść styl na inne urządzenie.
 - W **Dźwięk** ustawisz osobno redukcję szumu, wiatru, wyrazistość mowy i wyrównanie głośności. W stopce kliknij **Zgłoś błąd**, aby przygotować wiadomość do samodzielnego wysłania.
 - W sekcji **Projekty i presety** zapiszesz projekt lub własny styl. Aby wrócić do lokalnego szkicu, otwórz tę samą przeglądarkę na tym samym urządzeniu, kliknij **Przywróć** i ponownie wybierz oryginalne nagrania. Zachowaj te pliki.

@@ -1,6 +1,18 @@
 # AeroColor Free · Version history / Historia wersji
 
-## 1.8.4
+## 1.8.5 · Pending publication / Przed publikacją
+
+**English**
+
+- Auto Color checks each clip separately and reads HLG tags when present. To override the result, open **More tools → Advanced colors → Recording profile**.
+- Applying a look keeps the input profile of each shot. Reopening a saved project restores its manual choices.
+
+**Polski**
+
+- Auto-Kolor dobiera profil osobno dla każdego ujęcia i odczytuje oznaczenie HLG z pliku. Profil można zmienić w **Więcej narzędzi → Zaawansowane kolory → Profil nagrania**.
+- Nałożenie stylu zachowuje profil nagrania. Po otwarciu projektu każdy klip odzyskuje zapisane ustawienie.
+
+## 1.8.4 · Pending publication / Przed publikacją
 
 **English**
 
