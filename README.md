@@ -28,7 +28,8 @@ Use audio you have permission to publish. For music from the [YouTube Studio Aud
 
 - Position the playhead and choose **Title and caption → Add caption here**. Type your caption and choose 1, 2, 3 or 5 seconds.
 - Open **More tools → Clip tools** to split or duplicate a clip, reverse it, vary its speed or save a frame as a PNG. Choose **Import video → Export each video separately** for a batch of individual files.
-- Under **Advanced colors → Reference**, select another shot to match the current clip to it. Adjust the strength with the slider.
+- Find the palette, color wheels and reference matching in **More tools → Advanced colors**. Hiding the controls keeps your edits active.
+- In the basic view, select **My looks → Save look** to reuse your grade. Download an **.aerolook** file to take it to another device.
 - **Audio** provides separate controls for noise, wind, voice clarity and leveling. Select **Report a bug** in the footer to prepare a message that you can send yourself.
 - Use **Projects & looks** to save your edit or reuse a look. To restore a local draft, open the same browser on the same device, choose **Restore** and select the original videos again. Keep those files.
 - For best results, use an up-to-date Chrome or Edge browser. Available resolutions and frame rates depend on your device and browser. If a 10-bit HEVC clip won’t play, try converting a copy to an 8-bit H.264 MP4.

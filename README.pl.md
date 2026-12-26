@@ -28,7 +28,8 @@ Użyj muzyki, którą możesz opublikować. Jeśli wybierasz utwór z [Bibliotek
 
 - Ustaw suwak i wybierz **Tytuł i podpis → Dodaj podpis tutaj**. Wpisz tekst i wybierz 1, 2, 3 albo 5 s.
 - W **Więcej narzędzi → Edycja klipu** podzielisz lub zduplikujesz ujęcie, zmienisz kierunek i tempo albo zapiszesz klatkę PNG. Osobne pliki przygotujesz przez **Wgraj film → Eksportuj każdy film osobno**.
-- Aby dopasować bieżące ujęcie do innego, otwórz **Zaawansowane kolory → Wzór** i wybierz ujęcie wzorcowe. Siłę efektu ustaw suwakiem.
+- Paletę, koła barw i wzór znajdziesz w **Więcej narzędzi → Zaawansowane kolory**. Gdy ukryjesz narzędzia, korekcja pozostanie aktywna.
+- W widoku podstawowym wybierz **Moje style → Zapisz styl**, żeby później zastosować te same kolory. Plik **.aerolook** pozwala przenieść styl na inne urządzenie.
 - W **Dźwięk** ustawisz osobno redukcję szumu, wiatru, wyrazistość mowy i wyrównanie głośności. W stopce kliknij **Zgłoś błąd**, aby przygotować wiadomość do samodzielnego wysłania.
 - W sekcji **Projekty i presety** zapiszesz projekt lub własny styl. Aby wrócić do lokalnego szkicu, otwórz tę samą przeglądarkę na tym samym urządzeniu, kliknij **Przywróć** i ponownie wybierz oryginalne nagrania. Zachowaj te pliki.
 - Najlepiej użyć aktualnej wersji Chrome lub Edge. Dostępne rozdzielczości i liczba klatek na sekundę zależą od urządzenia i przeglądarki. Jeśli nagranie HEVC 10-bit się nie odtwarza, spróbuj przekonwertować jego kopię do MP4 z kodekiem H.264 8-bit.
