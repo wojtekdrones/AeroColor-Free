@@ -1,6 +1,6 @@
 # AeroColor Free · Version history / Historia wersji
 
-## 1.8.5 · Pending publication / Przed publikacją
+## 1.8.5
 
 **English**
 
@@ -12,7 +12,7 @@
 - Auto-Kolor dobiera profil osobno dla każdego ujęcia i odczytuje oznaczenie HLG z pliku. Profil można zmienić w **Więcej narzędzi → Zaawansowane kolory → Profil nagrania**.
 - Nałożenie stylu zachowuje profil nagrania. Po otwarciu projektu każdy klip odzyskuje zapisane ustawienie.
 
-## 1.8.4 · Pending publication / Przed publikacją
+## 1.8.4
 
 **English**
 

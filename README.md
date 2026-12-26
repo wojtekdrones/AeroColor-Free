@@ -9,7 +9,7 @@
 
 All editing tools and MP4 exports are free, with a 30-minute limit. No account, payment, ad viewing or watermark. Your video and audio stay on your device.
 
-The public editor is on **1.8.3**. Updates 1.8.4 and 1.8.5 are pending publication.
+The public editor is on **1.8.5**.
 
 ## Make your first movie
 

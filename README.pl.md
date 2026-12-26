@@ -9,7 +9,7 @@
 
 Wszystkie narzędzia i eksport MP4 są darmowe. Limit długości filmu wynosi **30 minut**. Nie musisz zakładać konta ani oglądać reklam. Gotowy film nie ma znaku wodnego. Nagrania i muzyka pozostają na Twoim urządzeniu.
 
-Na stronie działa wersja **1.8.3**. Zmiany 1.8.4 i 1.8.5 czekają na publikację.
+Na stronie działa wersja **1.8.5**.
 
 ## Zmontuj pierwszy film
 
