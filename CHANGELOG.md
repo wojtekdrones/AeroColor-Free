@@ -1,5 +1,15 @@
 # AeroColor Free · Version history / Historia wersji
 
+## 1.8.4
+
+**English**
+
+- Enter a caption duration in seconds, including decimals. Press Enter or click outside the field. The arrow still offers 1, 2, 3 and 5 seconds.
+
+**Polski**
+
+- Wpisz czas wyświetlania podpisu w sekundach, np. 2,5. Zatwierdź Enterem lub kliknij poza polem. Pod strzałką nadal masz 1, 2, 3 i 5 sekund.
+
 ## 1.8.3
 
 **English**
