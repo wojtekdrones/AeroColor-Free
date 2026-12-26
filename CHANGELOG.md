@@ -1,6 +1,6 @@
 # AeroColor Free · Version history / Historia wersji
 
-## 1.8.6 · Upcoming / W przygotowaniu
+## 1.8.6
 
 **English**
 

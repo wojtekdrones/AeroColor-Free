@@ -3,13 +3,13 @@
 <h1 align="center">AeroColor Free</h1>
 <p align="center">Color, stabilize and edit videos from your phone, camera or drone in your browser.</p>
 
-<p align="center"><a href="https://aerocolor-fpv.slopedhouse10.chatgpt.site/?edit&amp;lang=en"><img src="media/demo.svg" height="46" alt="Open the browser editor"></a></p>
+<p align="center"><a href="https://aerocolor.pages.dev/?edit&amp;lang=en"><img src="media/demo.svg" height="46" alt="Open the browser editor"></a></p>
 
-[Home](https://aerocolor-fpv.slopedhouse10.chatgpt.site/?home&lang=en) · [Open editor](https://aerocolor-fpv.slopedhouse10.chatgpt.site/?edit&lang=en) · [Polski](README.pl.md) · [Version history](CHANGELOG.md)
+[Home](https://aerocolor.pages.dev/?home&lang=en) · [Open editor](https://aerocolor.pages.dev/?edit&lang=en) · [Polski](README.pl.md) · [Version history](CHANGELOG.md)
 
 All editing tools and MP4 exports are free, with a 30-minute limit. No account, payment, ad viewing or watermark. Your video and audio stay on your device.
 
-The public editor is on **1.8.5**. The new panel names below are coming in **1.8.6**.
+The public editor is on **1.8.6**. To reopen a draft saved before the move, use the [previous editor](https://aerocolor-fpv.slopedhouse10.chatgpt.site/?edit&lang=en) in the same browser on the same device.
 
 ## Make your first movie
 
@@ -18,7 +18,7 @@ The public editor is on **1.8.5**. The new panel names below are coming in **1.8
 3. Arrange the shots. To remove a section, position the playhead at the start of the unwanted part and select **Cut out a section**. Move to the end of that part and select **Cut out**.
 4. Select **Play all** to review your sequence. Check the duration, resolution, frame rate and audio above the preview, then select **Export** to save the MP4.
 
-[![Compare the original and the edited landscape in the demo](media/comparison.jpg)](https://aerocolor-fpv.slopedhouse10.chatgpt.site/?edit&lang=en)
+[![Compare the original and the edited landscape in the demo](media/comparison.jpg)](https://aerocolor.pages.dev/?edit&lang=en)
 
 ## Cut to music
 
@@ -33,14 +33,14 @@ Use audio you have permission to publish. For music from the [YouTube Studio Aud
 - Find the palette, color wheels and reference matching in **More tools → Advanced colors**. Hiding the controls keeps your edits active.
 - Starting with 1.8.5, each new clip starts on **Auto**. If you know your camera profile, set it in **More tools → Advanced colors → Recording profile**.
 - In the basic view, select **My looks → Save look** to reuse your grade. Download an **.aerolook** file to take it to another device.
-- Open **Audio** on a clip with sound. Expand the controls under **Original** (**Audio effects and details** in 1.8.6) to reduce noise and wind, improve voice clarity or balance the volume. These controls affect the original recording.
-- Use the image controls (**Image effects** in 1.8.6) to reduce image noise or adjust sharpness, grain, vignette and glow.
+- Open **Audio** on a clip with sound. Expand **Audio effects and details** under **Original** to reduce noise and wind, improve voice clarity or balance the volume. These controls affect the original recording.
+- Use **Image effects** to reduce image noise or adjust sharpness, grain, vignette and glow.
 - Select **Report a bug** in the footer to prepare a message you can review and send.
 - Use **Projects & looks** to save your edit or reuse a look. To restore a local draft, open the same browser on the same device, choose **Restore** and select the original videos again. Keep those files.
 - For best results, use an up-to-date Chrome or Edge browser. Available resolutions and frame rates depend on your device and browser. If a 10-bit HEVC clip won’t play, try converting a copy to an 8-bit H.264 MP4.
 
 ## Contact
 
-Open **Contact** on the [home page](https://aerocolor-fpv.slopedhouse10.chatgpt.site/?home&lang=en) to see and copy **aerocolorsupport@gmail.com**. For public bug reports, leave out personal details and private footage.
+Open **Contact** on the [home page](https://aerocolor.pages.dev/?home&lang=en) to see and copy **aerocolorsupport@gmail.com**. For public bug reports, leave out personal details and private footage.
 
 [Report a bug](https://github.com/wojtekdrones/AeroColor-Free/issues/new/choose) · [License](LICENSE.txt) · [Third-party notices](NOTICE.txt)
