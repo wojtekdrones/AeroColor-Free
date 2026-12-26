@@ -7,7 +7,7 @@
 
 [Strona główna](https://aerocolor-fpv.slopedhouse10.chatgpt.site/?home&lang=pl) · [Otwórz edytor](https://aerocolor-fpv.slopedhouse10.chatgpt.site/?edit&lang=pl) · [English](README.md) · [Historia wersji](CHANGELOG.md)
 
-W **wersji 1.8.2** wszystkie narzędzia i eksport MP4 są darmowe. Limit długości filmu wynosi **30 minut**. Nie musisz zakładać konta ani oglądać reklam. Gotowy film nie ma znaku wodnego. Nagrania i muzyka pozostają na Twoim urządzeniu.
+W **wersji 1.8.3** wszystkie narzędzia i eksport MP4 są darmowe. Limit długości filmu wynosi **30 minut**. Nie musisz zakładać konta ani oglądać reklam. Gotowy film nie ma znaku wodnego. Nagrania i muzyka pozostają na Twoim urządzeniu.
 
 ## Zmontuj pierwszy film
 
@@ -27,7 +27,7 @@ Użyj muzyki, którą możesz opublikować. Jeśli wybierasz utwór z [Bibliotek
 ## Dalsza edycja
 
 - Ustaw suwak i wybierz **Tytuł i podpis → Dodaj podpis tutaj**. Wpisz tekst i wybierz 1, 2, 3 albo 5 s.
-- W **Więcej narzędzi → Edycja klipu** podzielisz lub zduplikujesz ujęcie, zmienisz kierunek i tempo albo zapiszesz klatkę PNG. Osobne pliki przygotujesz przez **Wybierz filmy do osobnego eksportu**.
+- W **Więcej narzędzi → Edycja klipu** podzielisz lub zduplikujesz ujęcie, zmienisz kierunek i tempo albo zapiszesz klatkę PNG. Osobne pliki przygotujesz przez **Wgraj film → Eksportuj każdy film osobno**.
 - Aby dopasować bieżące ujęcie do innego, otwórz **Zaawansowane kolory → Wzór** i wybierz ujęcie wzorcowe. Siłę efektu ustaw suwakiem.
 - W **Dźwięk** ustawisz osobno redukcję szumu, wiatru, wyrazistość mowy i wyrównanie głośności. W stopce kliknij **Zgłoś błąd**, aby przygotować wiadomość do samodzielnego wysłania.
 - W sekcji **Projekty i presety** zapiszesz projekt lub własny styl. Aby wrócić do lokalnego szkicu, otwórz tę samą przeglądarkę na tym samym urządzeniu, kliknij **Przywróć** i ponownie wybierz oryginalne nagrania. Zachowaj te pliki.

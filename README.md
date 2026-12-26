@@ -7,7 +7,7 @@
 
 [Home](https://aerocolor-fpv.slopedhouse10.chatgpt.site/?home&lang=en) · [Open editor](https://aerocolor-fpv.slopedhouse10.chatgpt.site/?edit&lang=en) · [Polski](README.pl.md) · [Version history](CHANGELOG.md)
 
-**Version 1.8.2** gives you all editing tools and MP4 exports for free, with a 30-minute limit. No account, payment, ad viewing or watermark. Your video and audio stay on your device.
+**Version 1.8.3** gives you all editing tools and MP4 exports for free, with a 30-minute limit. No account, payment, ad viewing or watermark. Your video and audio stay on your device.
 
 ## Make your first movie
 
@@ -27,7 +27,7 @@ Use audio you have permission to publish. For music from the [YouTube Studio Aud
 ## Keep editing
 
 - Position the playhead and choose **Title and caption → Add caption here**. Type your caption and choose 1, 2, 3 or 5 seconds.
-- Open **More tools → Clip tools** to split or duplicate a clip, reverse it, vary its speed or save a frame as a PNG. Choose **Select videos for separate exports** for a batch of individual files.
+- Open **More tools → Clip tools** to split or duplicate a clip, reverse it, vary its speed or save a frame as a PNG. Choose **Import video → Export each video separately** for a batch of individual files.
 - Under **Advanced colors → Reference**, select another shot to match the current clip to it. Adjust the strength with the slider.
 - **Audio** provides separate controls for noise, wind, voice clarity and leveling. Select **Report a bug** in the footer to prepare a message that you can send yourself.
 - Use **Projects & looks** to save your edit or reuse a look. To restore a local draft, open the same browser on the same device, choose **Restore** and select the original videos again. Keep those files.

@@ -1,5 +1,17 @@
 # AeroColor Free · Version history / Historia wersji
 
+## 1.8.3
+
+**English**
+
+- Blue Hour is always in the first two recommended looks. The automatic pick stays first.
+- Import one clip, merge clips or export them separately from **Import video**. The editor version now appears in the footer.
+
+**Polski**
+
+- Blue Hour jest zawsze wśród dwóch pierwszych propozycji w „Polecanych”. Pierwsze miejsce zajmuje styl dobrany automatycznie.
+- W menu **Wgraj film** otworzysz jedno nagranie, połączysz kilka lub wyeksportujesz każde osobno. Numer wersji znajdziesz w stopce.
+
 ## 1.8.2
 
 **English**
